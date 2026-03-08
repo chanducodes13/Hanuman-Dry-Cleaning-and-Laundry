@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hanuman Dry Cleaning & Laundry</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header with Vintage Logo -->
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <!-- Modern Vintage Logo (Option 1 - Recommended) -->
+      <div class="vintage-logo">
+        <div class="logo-badge">
+          <div class="logo-outer-ring">
+            <div class="logo-inner-circle">
+              <span class="logo-year">EST.2024</span>
+              <div class="logo-initials">DR</div>
+              <span class="logo-dot">✦</span>
+            </div>
+          </div>
+          <div class="logo-text-block">
+            <span class="logo-main">HANUMAN</span>
+            <span class="logo-sub">DRY CLEAN & LAUNDRY</span>
+            <span class="logo-owner">Ramulu Dandu • PROP.</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="header-right">
+        <div class="contact-info">
+          <i class="fas fa-phone-alt" style="color: #ffd700;"></i>
+          <span>+91 9908170134</span>
+        </div>
+        
+        <!-- Cart (same as before) -->
+        <div class="cart-container">
+          <button class="cart-btn" id="cartBtn">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          
+          <div class="cart-dropdown" id="cartDropdown">
+            <h3>Your Cart</h3>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-total">
+              <span>Total:</span>
+              <span class="total-amount" id="cartTotal">₹0</span>
+            </div>
+            <a href="#booking" class="checkout-btn">Proceed to Booking</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="badge">Since 2024</span>
+          <h1>Professional Dry Cleaning & <span class="highlight">Laundry Services</span></h1>
+          <p>Free pickup & delivery • 24-hour service • Stain removal guaranteed</p>
+          
+          <div class="offer-banner">
+            <i class="fas fa-tag"></i>
+            <span>Special Offer: 20% OFF on first 3 orders</span>
+          </div>
+          
+          <a href="#booking" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Choose from our range of professional services</p>
+        
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-tshirt"></i>
+            </div>
+            <h3>Dry Cleaning</h3>
+            <p class="price">₹99 <span class="original-price">₹124</span></p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> Stain removal</li>
+              <li><i class="fas fa-check"></i> Gentle pressing</li>
+              <li><i class="fas fa-check"></i> Fabric care</li>
+            </ul>
+            <button class="add-to-cart" onclick="addToCart('Dry Cleaning', 99)">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+          
+          <!-- Service Card 2 -->
+          <div class="service-card popular">
+            <div class="popular-badge">Most Popular</div>
+            <div class="service-icon">
+              <i class="fas fa-water"></i>
+            </div>
+            <h3>Wash & Fold</h3>
+            <p class="price">₹49 <span class="original-price">₹61</span></p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> Color separation</li>
+              <li><i class="fas fa-check"></i> Stain treatment</li>
+              <li><i class="fas fa-check"></i> Neat folding</li>
+            </ul>
+            <button class="add-to-cart" onclick="addToCart('Wash & Fold', 49)">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+          
+          <!-- Service Card 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-iron"></i>
+            </div>
+            <h3>Steam Iron</h3>
+            <p class="price">₹29 <span class="original-price">₹36</span></p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> Wrinkle-free</li>
+              <li><i class="fas fa-check"></i> Anti-shrink</li>
+              <li><i class="fas fa-check"></i> Fresh scent</li>
+            </ul>
+            <button class="add-to-cart" onclick="addToCart('Steam Iron', 29)">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+          
+          <!-- Service Card 4 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-bed"></i>
+            </div>
+            <h3>Home Linen</h3>
+            <p class="price">₹199 <span class="original-price">₹249</span></p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> Deep cleaning</li>
+              <li><i class="fas fa-check"></i> Sanitization</li>
+              <li><i class="fas fa-check"></i> Fold & pack</li>
+            </ul>
+            <button class="add-to-cart" onclick="addToCart('Home Linen', 199)">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <h2 class="section-title">Price List</h2>
+        <p class="section-subtitle">Transparent pricing with no hidden charges</p>
+        
+        <div class="pricing-grid">
+          <div class="price-item">
+            <span>Shirt / Top</span>
+            <span class="price-value">₹39</span>
+          </div>
+          <div class="price-item">
+            <span>Pant / Jeans</span>
+            <span class="price-value">₹49</span>
+          </div>
+          <div class="price-item">
+            <span>Suit (2 Piece)</span>
+            <span class="price-value">₹199</span>
+          </div>
+          <div class="price-item">
+            <span>Saree</span>
+            <span class="price-value">₹99</span>
+          </div>
+          <div class="price-item">
+            <span>Blanket</span>
+            <span class="price-value">₹199</span>
+          </div>
+          <div class="price-item">
+            <span>Curtains</span>
+            <span class="price-value">₹149</span>
+          </div>
+        </div>
+        
+        <div class="guarantee-badge">
+          <i class="fas fa-shield-alt"></i>
+          <span>Owner's Guarantee: 100% satisfaction or money back</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section (NEW) -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+        <p class="section-subtitle">Your trusted laundry partner since 2024</p>
+        
+        <div class="about-grid">
+          <div class="about-content">
+            <div class="about-story">
+              <h3><i class="fas fa-book-open"></i> Our Story</h3>
+              <p>Founded in 2024 by <strong>Ramulu Dandu</strong>, Hanuman Dry Cleaning started as a small family-run laundry shop in Manakondur. With a vision to provide premium quality dry cleaning services at affordable prices, we have grown to become one of the most trusted laundry service providers in the city.</p>
+              <p>What started with just one machine and a dream, today serves over 1000 happy customers. Our journey has been built on trust, quality, and the blessings of Lord Hanuman.</p>
+            </div>
+            
+            <div class="about-mission">
+              <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+              <p>To provide the highest quality laundry services while maintaining the traditional values of honesty, integrity, and customer satisfaction. We aim to make professional garment care accessible to every household.</p>
+            </div>
+            
+            <div class="about-values">
+              <h3><i class="fas fa-heart"></i> Our Values</h3>
+              <ul class="values-list">
+                <li><i class="fas fa-check-circle"></i> Quality: We never compromise on quality</li>
+                <li><i class="fas fa-check-circle"></i> Trust: Your clothes are safe with us</li>
+                <li><i class="fas fa-check-circle"></i> Punctuality: On-time delivery guaranteed</li>
+                <li><i class="fas fa-check-circle"></i> Transparency: No hidden charges</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">1k+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">5k+</div>
+              <div class="stat-label">Garments Cleaned</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Customer Support</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="owner-message-about">
+          <div class="owner-quote-about">
+            <i class="fas fa-quote-left"></i>
+            <p>"I personally oversee every aspect of our service. From the moment your clothes are picked up to when they're delivered back, quality is my personal responsibility. Your trust is what keeps us going."</p>
+            <div class="owner-signature-about">
+              <strong>- Ramulu Dandu</strong>
+              <span>Founder & Owner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+      <div class="container">
+        <div class="booking-container">
+          <h2>Book a Pickup</h2>
+          <p>Fill the form below and we'll be at your doorstep within 60 minutes</p>
+          
+          <div class="cart-summary" id="cartSummary">
+            <h3>Selected Services</h3>
+            <div id="selectedServices"></div>
+            <div class="cart-summary-total" id="cartSummaryTotal">Total: ₹0</div>
+          </div>
+          
+          <form id="bookingForm" action="https://formspree.io/f/mzdjzdqr" method="POST">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Full Name *" required>
+            </div>
+            
+            <div class="form-group">
+              <input type="tel" id="mobile" placeholder="Mobile Number *" maxlength="10" required>
+            </div>
+            
+            <div class="form-group">
+              <input type="text" id="address" placeholder="Pickup Address *" required>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" id="date">
+              </div>
+              <div class="form-group">
+                <select id="time">
+                  <option>9 AM - 12 PM</option>
+                  <option>12 PM - 3 PM</option>
+                  <option>3 PM - 6 PM</option>
+                  <option>6 PM - 9 PM</option>
+                </select>
+              </div>
+            </div>
+            
+            <button type="submit" class="btn-submit">Request Pickup</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section with Working WhatsApp -->
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-subtitle">We're here to help 24/7</p>
+    
+    <div class="contact-grid">
+      <div class="contact-info">
+        <!-- Owner Info -->
+        <div class="info-item">
+          <i class="fas fa-user-tie"></i>
+          <div>
+            <h4>Owner</h4>
+            <p>Ramulu Dandu</p>
+          </div>
+        </div>
+        
+        <!-- Phone -->
+        <div class="info-item">
+          <i class="fas fa-phone-alt"></i>
+          <div>
+            <h4>Call Us</h4>
+            <a href="tel:+919908170134" class="contact-link">+91 99081 70134</a>
+          </div>
+        </div>
+        
+        <!-- WhatsApp - FIXED VERSION -->
+        <div class="info-item">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/919908170134?text=Hello%20Hanuman%20DryCleaning%2C%20I%20need%20laundry%20service%20pickup" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="whatsapp-link">
+              +91 99081 70134
+            </a>
+            <p class="whatsapp-hint">Click to chat instantly</p>
+          </div>
+        </div>
+        
+        <!-- Email -->
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:care@hanumanlaundry.com" class="contact-link">care@hanumanlaundry.com</a>
+          </div>
+        </div>
+        
+        <!-- Address -->
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Address</h4>
+            <p>Beside ZPHS, Manakondur-505469</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Owner Message -->
+      <div class="owner-message">
+        <i class="fas fa-quote-left"></i>
+        <p>"I personally ensure every garment gets the care it deserves. Your trust is my responsibility."</p>
+        <p class="owner-signature">- Ramulu Dandu</p>
+        <div class="quick-contact">
+          <a href="https://wa.me/919908170134?text=Hi%20Rajesh%20ji%2C%20I%20need%20laundry%20service" 
+             target="_blank" 
+             class="whatsapp-quick-btn">
+            <i class="fab fa-whatsapp"></i> Chat with Owner
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2025 Hanuman Dry Cleaning & Laundry. All rights reserved.</p>
+        <p>Proprietor: Ramulu Dandu | Since 2024</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notification -->
+  <div class="notification" id="notification"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
